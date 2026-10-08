@@ -1,0 +1,42 @@
+{
+  "package": "FA-PI public bridge-deck (Dorafshan) reproduction",
+  "manuscript": "From Fourier Amplitudes to Persistence Images for Impact-Echo Defect Detection",
+  "manuscript_version": "2026-10-09",
+  "manuscript_sha256": "71c24b16192141bd2573ae920e14d477453c8367c66ae9539bf298cd7269ea04",
+  "methods": [
+    "FA-PI-Softmax",
+    "FFT-Softmax",
+    "Smoothed-FFT-Softmax",
+    "CWT-Softmax-Magnitude"
+  ],
+  "primary_n": 500,
+  "n_sensitivity": [
+    200,
+    300,
+    400,
+    500,
+    600,
+    1000
+  ],
+  "fapi_sigma_grid": [
+    0.005,
+    0.01,
+    0.05,
+    0.1,
+    0.5,
+    1.0
+  ],
+  "smoothed_fft_sigma_grid_bins": [
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "fold_sd_ddof": 0,
+  "reference_files": {
+    "reference/metrics_n500.csv": "Table 4, Tables S1-S4 (bridge-deck), Figure 4",
+    "reference/summary.csv": "Table 5 (bridge-deck), fold-mean accuracy for every N",
+    "reference/bandwidth_sensitivity_n500.csv": "Figure 5(b), per-fold test accuracy for every sigma"
+  }
+}

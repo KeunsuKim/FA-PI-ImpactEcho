@@ -1,0 +1,38 @@
+{
+  "dataset": "Dorafshan",
+  "label_scheme": "original",
+  "run_tag": "20261003_cwt_aligned_folds_v1",
+  "source_run_tag": "20260820_condition_matched_v1",
+  "note": "split.npz is the canonical fold assignment: the same selected_cv_idx/test_idx and StratifiedKFold(5, seed=42) folds as the FA-PI/FFT N=500 runs.",
+  "seed": 42,
+  "test_size": 0.3,
+  "n_folds": 5,
+  "epochs": 100,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "image_size": 224,
+  "device": "cuda",
+  "result_dataset_name": "Dorafshan",
+  "class_names": {
+    "0": "Sound",
+    "1": "Defected"
+  },
+  "class_counts": {
+    "0": 1504,
+    "1": 512
+  },
+  "representation": "per-signal max-normalized CWT magnitude, float32 bicubic 224x224; no colormap, quantization, or clipping",
+  "wavelet": {
+    "name": "gmw",
+    "gamma": 3,
+    "beta": 60,
+    "nv": 32,
+    "scales": "log-piecewise",
+    "padtype": "reflect",
+    "l1_norm": true
+  },
+  "feature_dimension": 50176,
+  "classifier": "BatchNorm1d + Linear Softmax",
+  "augmentation": "none"
+}

@@ -1,0 +1,71 @@
+{
+  "dataset": "Dorafshan",
+  "label_scheme": "original",
+  "evaluation_mode": "CONDITION_MATCHED",
+  "run_tag": "20260910_validation_loss_v1_n0200",
+  "seed": 42,
+  "test_size": 0.3,
+  "n_folds": 5,
+  "epochs": 100,
+  "batch_size": 32,
+  "lr_classifier": 0.001,
+  "weight_decay": 0.01,
+  "use_pca_emph": true,
+  "include_svm": false,
+  "target_snr_dbs": [
+    0,
+    5,
+    10,
+    20
+  ],
+  "noise_modes": [
+    "Clean",
+    "Gaussian",
+    "Harmonic",
+    "Harmonic_Gaussian"
+  ],
+  "data_ratios": [
+    1.0
+  ],
+  "c_grid": [
+    0.1,
+    0.5,
+    1.0
+  ],
+  "fmax_grid": [
+    200
+  ],
+  "bandwidth_grid": [
+    0.005,
+    0.01,
+    0.05,
+    0.1,
+    0.5,
+    1.0
+  ],
+  "resolution": 100,
+  "weight_type": "linear",
+  "selection_metric": "minimum arithmetic mean of the five fold-best validation cross-entropy losses",
+  "tie_break": "first candidate in the fixed grid; accuracy and F1 are descriptive only",
+  "checkpoint_selection": "minimum validation cross-entropy within each fold",
+  "device": "cuda",
+  "class_names": {
+    "0": "Sound",
+    "1": "Defected"
+  },
+  "conditions": [
+    "Clean",
+    "Gaussian_0dB",
+    "Gaussian_5dB",
+    "Gaussian_10dB",
+    "Gaussian_20dB",
+    "Harmonic_0dB",
+    "Harmonic_5dB",
+    "Harmonic_10dB",
+    "Harmonic_20dB",
+    "Harmonic_Gaussian_0dB",
+    "Harmonic_Gaussian_5dB",
+    "Harmonic_Gaussian_10dB",
+    "Harmonic_Gaussian_20dB"
+  ]
+}
